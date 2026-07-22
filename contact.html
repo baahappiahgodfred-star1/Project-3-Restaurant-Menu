@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact, Savannah Fire Kitchen</title>
+  <meta name="description" content="Address, opening hours and reservation form for Savannah Fire Kitchen in Osu, Accra.">
+  <meta name="author" content="Godfred Appiah Baah">
+
+  <!-- Google Fonts: Roboto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="wrap hero__inner">
+      <p class="eyebrow">Savannah Fire Kitchen</p>
+      <h1>Contact &amp; reservations</h1>
+      <p class="hero__lede">
+        We hold tables for thirty minutes past the booking time. For groups over eight, or for a
+        set menu, send the details in the form below and the kitchen will reply the same day.
+      </p>
+    </div>
+  </header>
+
+  <main class="wrap page">
+
+    <p><a class="back-link" href="index.html">&larr; Back to the menu</a></p>
+
+    <!-- ============================================================
+         WHERE WE ARE
+         ============================================================ -->
+    <section>
+      <h2>Where we are</h2>
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>Address</h3>
+          <p>14 Oxford Street, Osu<br>Accra, Greater Accra Region<br>Ghana</p>
+        </div>
+        <div class="info-card">
+          <h3>Phone &amp; email</h3>
+          <p>+233 30 000 0000<br>hello@savannahfirekitchen.example</p>
+        </div>
+        <div class="info-card">
+          <h3>Parking</h3>
+          <p>Six spaces behind the building, entered from the lane beside the pharmacy.</p>
+        </div>
+        <div class="info-card">
+          <h3>Private dining</h3>
+          <p>The back room seats sixteen. Minimum spend applies on Friday and Saturday evenings.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         OPENING HOURS
+         ============================================================ -->
+    <section>
+      <h2>Opening hours</h2>
+      <div class="table-scroll">
+        <table class="hours">
+          <caption class="visually-hidden">Opening hours by day</caption>
+          <thead>
+            <tr><th scope="col">Day</th><th scope="col">Kitchen</th><th scope="col">Bar</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Monday</th><td>Closed</td><td>Closed</td></tr>
+            <tr><th scope="row">Tuesday</th><td>12:00, 22:00</td><td>12:00, 23:00</td></tr>
+            <tr><th scope="row">Wednesday</th><td>12:00, 22:00</td><td>12:00, 23:00</td></tr>
+            <tr><th scope="row">Thursday</th><td>12:00, 22:00</td><td>12:00, 23:00</td></tr>
+            <tr><th scope="row">Friday</th><td>12:00, 22:30</td><td>12:00, 00:30</td></tr>
+            <tr><th scope="row">Saturday</th><td>11:00, 22:30</td><td>11:00, 00:30</td></tr>
+            <tr><th scope="row">Sunday</th><td>11:00, 21:00</td><td>11:00, 22:00</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         RESERVATION FORM
+         Every control has an explicit <label for>.
+         No back end on a checkpoint project, so the form does not submit
+         anywhere; it is here to show correct form markup.
+         ============================================================ -->
+    <section>
+      <h2>Book a table</h2>
+      <form class="form" action="#" method="post">
+
+        <div class="field">
+          <label for="res-name">Full name</label>
+          <input type="text" id="res-name" name="name" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+          <label for="res-email">Email address</label>
+          <input type="email" id="res-email" name="email" autocomplete="email" required>
+        </div>
+
+        <div class="field">
+          <label for="res-phone">Phone number</label>
+          <input type="tel" id="res-phone" name="phone" autocomplete="tel">
+        </div>
+
+        <div class="field">
+          <label for="res-date">Date</label>
+          <input type="date" id="res-date" name="date" required>
+        </div>
+
+        <div class="field">
+          <label for="res-time">Time</label>
+          <input type="time" id="res-time" name="time" required>
+        </div>
+
+        <div class="field">
+          <label for="res-guests">Number of guests</label>
+          <select id="res-guests" name="guests">
+            <option value="1">1</option>
+            <option value="2" selected>2</option>
+            <option value="4">4</option>
+            <option value="6">6</option>
+            <option value="8">8</option>
+            <option value="more">More than 8</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="res-notes">Allergies or anything else we should know</label>
+          <textarea id="res-notes" name="notes" rows="4"></textarea>
+        </div>
+
+        <button class="btn" type="submit">Send request</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer__small">
+        &copy; 2026 Savannah Fire Kitchen. Fictional restaurant built as a bootcamp checkpoint by Godfred Appiah Baah.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
