@@ -1,4 +1,4 @@
-# Restaurant Menu, HTML Checkpoint
+# Restaurant Menu: HTML Checkpoint
 
 **Savannah Fire Kitchen**, a fictional West African and continental grill in Osu, Accra.
 
@@ -24,7 +24,7 @@ Requirements:
 
 | # | Requirement | Where it lives in `index.html` |
 |---|---|---|
-| 1 | Restaurant name in the title | `<title>Savannah Fire Kitchen, Menu</title>` |
+| 1 | Restaurant name in the title | `<title>Savannah Fire Kitchen | Menu</title>` |
 | 2 | A heading per section | three `<h2>` elements: Appetizers, Main Courses, Desserts |
 | 3 | Three or more items with descriptions | **five** items per section, each with a `<strong>` name and a `<p>` description |
 | 4 | Unordered list per section | three `<ul class="menu-list">` blocks, one inside each `<section>` |
